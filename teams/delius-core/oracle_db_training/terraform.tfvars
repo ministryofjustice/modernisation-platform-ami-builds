@@ -28,6 +28,7 @@ block_device_mappings_ebs = [
     device_name = "/dev/xvdb" # /u01 oracle app disk
     volume_size = 256
     volume_type = "io1"
+    iops        = 12800
   },
   {
     device_name = "/dev/xvdca" # /u02 oracle app disk
