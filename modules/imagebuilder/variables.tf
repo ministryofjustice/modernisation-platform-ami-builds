@@ -81,6 +81,7 @@ variable "block_device_mappings_ebs" {
     volume_size = number
     volume_type = string
     snapshot_id = optional(string)
+    iops        = optional(number)
   }))
   description = "the block device mappings"
 
